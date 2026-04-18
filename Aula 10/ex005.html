@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+
+    <style>
+        #area {
+            background-color: chartreuse;
+            color: white;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="area" onclick="clicar()" onmouseenter="entrar()" onmouseout="sair()">
+        Interaja...
+    </div>
+    
+
+
+    <script>
+
+        let a = window.document.getElementById('area')
+        function clicar() {
+            let a = window.document.getElementById('area')
+            a.innerText = 'Clicou!'
+        }   
+        function entrar() {
+            a.innerText = "Entrou!"
+            a.style.background = 'green'
+        }
+        function sair(){
+            a.innerText = "Saiu!"
+            a.style.background = 'red'
+        }
+
+
+    </script>
+
+
+</body>
+</html>
