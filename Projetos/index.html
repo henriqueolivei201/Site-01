@@ -3,51 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href= "style.css">
     <title> About me </title>
-
-<style>
-    body{
-        background-color: #6B7280;
-        font-family: Arial, sans-serif
-    }
-    img{
-        height: 200px;
-        width: 200px; ;
-        border-radius: 40px;
-    }
-    .inf{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        
-    }
-    .cards{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap:30px;
-        
-    }
-    .neg{
-        background-color: whitesmoke;
-        border-radius: 30px;
-        width:300px;
-        height: auto;
-        transition: background-color 1.2s ease;
-        font-size: large;
-    }
-    .pos{   
-        background-color:whitesmoke;
-        border-radius: 30px;
-        width: 300px;
-        height: auto;    
-        font-size: large;
-        transition: background-color 1.2s ease;
-    }
-
-    
-
-</style>
 
 </head>
 
@@ -74,25 +31,9 @@
 </div>
 
 
-<script>
-    const cardPositivo = document.querySelector('.pos')
-    const cardNegativo = document.querySelector('.neg')
-
-    cardPositivo.addEventListener('mouseenter', () => {
-        cardPositivo.style.backgroundColor = 'green';
-    })
-        cardPositivo.addEventListener('mouseleave', () => {
-        cardPositivo.style.backgroundColor = 'whitesmoke';
-    })
-    cardNegativo.addEventListener('mouseenter', () => {
-        cardNegativo.style.backgroundColor = 'red'
-    })
-    cardNegativo.addEventListener('mouseleave', () => {
-        cardNegativo.style.backgroundColor = 'whitesmoke'
-    })
-
-</script>
 </body>
+
+<script src="script.js"></script>
 
 </html>
 
