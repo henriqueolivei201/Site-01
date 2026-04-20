@@ -1,7 +1,5 @@
-
-
 body{
-        background-color: #6B7280;
+        background-color: #44403C;
         font-family: Arial, sans-serif
     }
     img{
@@ -19,14 +17,14 @@ body{
         display: flex;
         justify-content: center;
         align-items: center;
-        gap:30px;
+        gap:300px;
         
     }
     .neg{
         background-color: whitesmoke;
         border-radius: 30px;
         width:300px;
-        height: auto;
+        height: 410px;
         transition: background-color 1.2s ease;
         font-size: large;
     }
@@ -38,3 +36,14 @@ body{
         font-size: large;
         transition: background-color 1.2s ease;
     }
+    .exp{
+        background-color:whitesmoke;
+        border-radius: 30px;
+        width: 300px;
+        height: auto;
+        font-size: large;
+        transition: background-color 1.5s ease;
+    }
+    
+
+    
