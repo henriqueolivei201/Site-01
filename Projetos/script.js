@@ -3,20 +3,42 @@
     const cardExp = document.querySelector('.exp')
 
     cardPositivo.addEventListener('mouseenter', () => {
-        cardPositivo.style.backgroundColor = 'green';
+        cardPositivo.style.backgroundColor = '#84CC16';
     })
     cardPositivo.addEventListener('mouseleave', () => {
-        cardPositivo.style.backgroundColor = 'whitesmoke';
+        cardPositivo.style.backgroundColor = ''
     })
     cardNegativo.addEventListener('mouseenter', () => {
-        cardNegativo.style.backgroundColor = 'red'
+        cardNegativo.style.backgroundColor = '#f52323'
     })
     cardNegativo.addEventListener('mouseleave', () => {
-        cardNegativo.style.backgroundColor = 'whitesmoke'
+        
+        cardNegativo.style.backgroundColor = '';
     })
     cardExp.addEventListener('mouseenter', () => {
         cardExp.style.backgroundColor ='#06B6D4'
     } )
     cardExp.addEventListener('mouseleave', () => {
-        cardExp.style.backgroundColor = 'whitesmoke'
+        cardExp.style.backgroundColor = ''
     })
+
+const btn = document.getElementById("tema");
+const currentTheme = localStorage.getItem("theme");
+
+// Verifica se o usuário já tinha escolhido o modo escuro antes
+if (currentTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+}
+
+btn.addEventListener("click", function() {
+    // Alterna o atributo data-theme
+    let theme = document.documentElement.getAttribute("data-theme");
+    
+    if (theme === "dark") {
+        document.documentElement.setAttribute("data-theme", "light");
+        localStorage.setItem("theme", "light"); // Salva a preferência
+    } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("theme", "dark"); // Salva a preferência
+    }
+});

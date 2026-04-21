@@ -1,7 +1,26 @@
+:root {
+    --bg-color: #f4f4f4;       /* Cor de fundo */
+    --text-color: #333333;     /* Cor do texto */
+    --card-bg: #ffffff;        /* Fundo dos cards */
+    --accent-color: #0984e3;   /* Cor de destaque */
+}
+
 body{
-        background-color: #44403C;
-        font-family: Arial, sans-serif
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; 
+    font-family: Arial, sans-serif
     }
+
+
+/* Cores para o Modo Escuro */
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #f4f4f4;
+    --card-bg: #2d2d2d;
+    --accent-color: #74b9ff;
+}
+
     img{
         height: 200px;
         width: 200px; ;
@@ -18,31 +37,36 @@ body{
         justify-content: center;
         align-items: center;
         gap:300px;
+        color: var(--text-color);
         
     }
     .neg{
-        background-color: whitesmoke;
+        background-color: var(--card-bg);
         border-radius: 30px;
         width:300px;
         height: 410px;
-        transition: background-color 1.2s ease;
+        transition: background-color 0.8s ease;
         font-size: large;
     }
     .pos{   
-        background-color:whitesmoke;
+        background-color:var(--card-bg);
         border-radius: 30px;
         width: 300px;
         height: auto;    
         font-size: large;
-        transition: background-color 1.2s ease;
+        transition: background-color 0.8s ease;
     }
     .exp{
-        background-color:whitesmoke;
+        background-color:var(--card-bg);
         border-radius: 30px;
         width: 300px;
         height: auto;
         font-size: large;
-        transition: background-color 1.5s ease;
+        transition: background-color 1s ease;
+    }
+    .perf{
+      text-align: center;
+        
     }
     
 
