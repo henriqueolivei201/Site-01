@@ -65,9 +65,27 @@ body{
         transition: background-color 1s ease;
     }
     .perf{
-      text-align: center;
-        
+      text-align: center;   
     }
-    
 
+@media (max-width: 768px) {
     
+    .cards {
+        flex-direction: column; 
+        gap: 30px;              
+        padding: 20px;
+    }
+
+    .pos, .neg, .exp {
+        width: 90%;             
+        max-width: 250px;       
+        height: auto;           
+    }
+
+    h1 {
+        font-size: 1.2rem;     
+    }
+    h2 {
+        font-size: small;
+    }
+}
