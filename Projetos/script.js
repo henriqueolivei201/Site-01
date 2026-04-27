@@ -42,4 +42,31 @@ btn.addEventListener("click", function() {
         localStorage.setItem("theme", "dark"); // Salva a preferência
     }
 });
+// Save dos campos editados pelo usuário
+const camposEditaveis = document.querySelectorAll('.input-item, .input-nome, .input-ocupacao');
 
+camposEditaveis.forEach((campo, index) => {
+    
+    const salvo = localStorage.getItem(`conteudo-site-${index}`);
+    
+    if (salvo) {
+        campo.value = salvo;
+        
+        // Ajuste de altura do texto
+        if (campo.tagName === 'TEXTAREA') {
+            campo.style.height = 'auto';
+            campo.style.height = campo.scrollHeight + 'px';
+        }
+    }
+
+    // 3. Salva automaticamente ao digitar
+    campo.addEventListener('input', () => {
+        localStorage.setItem(`conteudo-site-${index}`, campo.value);
+        
+        // Se for textarea, ajusta a altura dinamicamente
+        if (campo.tagName === 'TEXTAREA') {
+            campo.style.height = 'auto';
+            campo.style.height = campo.scrollHeight + 'px';
+        }
+    });
+});

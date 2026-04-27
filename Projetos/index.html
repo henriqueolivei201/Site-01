@@ -9,44 +9,49 @@
 </head>
 
 <body>
-    
+
         <div class="perf">
-            <h1> Nome: Henrique Lima </h1>
-            <img src="./eu.png.jpg" alt="">
-            <h2> Ocupação: Desenvolvedor Iniciante</h2>
-            <h2> Início no dia: 10/04/2026 </h2>
+            <div class="topo-site">
+                <h1>Nome: <input type="text" class="input-nome" placeholder="*Nome do Candidato"></h1>
+                <img src="./eu.png.jpg" alt="">
+                <h2>Ocupação: <input type="text" class="input-ocupacao" placeholder="Ex: Desenvolvedor Iniciante"></h2>
+                <h2> Início no dia: <input type="text" class="input-diainicial" placeholder="00/00/0000"> </h2>
+            </div>
         </div>
     <div class="inf">
         <button id= "tema" style="padding: 20px; cursor: pointer; border-radius: 10px;">
     Alternar Tema
 </button>
-        <div class="cards">
-            <div class="pos">
-                <h2> Caracteristicas positivas do empregado:</h2>
-                <h2> * Característica positiva 1</h2>
-                <h2> * Característica positiva 2</h2>
-                <h2> * Característica positiva 3 </h2>
-            </div>
+<div class="cards">
+    <div class="pos">
+        <h1>Características positivas do candidato:</h1>
+    
+        <div class="item-personalizavel">
+            <textarea class="input-item" placeholder="*Característica positiva 1"></textarea> 
+            <textarea class="input-item" placeholder="*Característica positiva 2"></textarea>
+            <textarea class="input-item" placeholder="*Característica positiva 3"></textarea>
+        </div>
+    </div>
             <div class="neg">
-                <h1> Pontos a desenvolver: </h1>
-                <h2> * Característica negativa 1 </h2>
-                <h2> * Característica negativa 2 </h2>
-                <h2> * Característica negativa 3 </h2>
+                <h1> Pontos a desenvolver do candidato: </h1>
+              <div class="item-personalizavel">  
+                <textarea class="input-item" placeholder="*Característica negativa 1"></textarea>
+                <textarea class="input-item" placeholder="*Característica negativa 2"></textarea>
+                <textarea class="input-item" placeholder="*Característica negativa 3"></textarea>
+              </div>
             </div>
             <div class="exp">
                 <h1>Experiência: </h1>
-                <h2> Emprego 1</h2>
-                <h2> Tempo no emprego 1</h2>
-                <h2> Emprego 2</h2>
-                <h2> Tempo no emprego 2</h2>
-                <h2> Emprego 3</h2>
-                <h2> Tempo no emprego 3</h2>
+            <div class="item-personalizavel">
+                <textarea class="input-item" placeholder="1° Emprego"></textarea>
+                <textarea class="input-item" placeholder="Tempo no emprego 1"></textarea>
+                <textarea class="input-item" placeholder="2° Emprego"></textarea>
+                <textarea class="input-item" placeholder="Tempo no 2° emprego"></textarea>
 
             </div>
+            </div>
         </div>  
-        
-
-    </div>
+</div>
 
 
 </body>

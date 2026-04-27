@@ -1,7 +1,7 @@
 :root {
     --bg-color: #f4f4f4;       /* Cor de fundo */
     --text-color: #333333;     /* Cor do texto */
-    --card-bg: #ffffff;        /* Fundo dos cards */
+    --card-bg: #E5E5E5;        /* Fundo dos cards */
     --accent-color: #0984e3;   /* Cor de destaque */
 }
 
@@ -13,7 +13,7 @@ body{
     }
 
 
-/* Cores para o Modo Escuro */
+/* Cores Modo Escuro */
 [data-theme="dark"] {
     --bg-color: #1a1a1a;
     --text-color: #f4f4f4;
@@ -36,7 +36,7 @@ body{
         display: flex;
         justify-content: center;
         align-items: center;
-        gap:300px;
+        gap:200px;
         color: var(--text-color);
         
     }
@@ -44,7 +44,7 @@ body{
         background-color: var(--card-bg);
         border-radius: 30px;
         width:300px;
-        height: 410px;
+        height: auto;
         transition: background-color 0.8s ease;
         font-size: large;
     }
@@ -68,7 +68,7 @@ body{
       text-align: center;   
     }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     
     .cards {
         flex-direction: column; 
@@ -83,9 +83,82 @@ body{
     }
 
     h1 {
-        font-size: 1.2rem;     
+        font-size: 1.9rem;     
     }
     h2 {
-        font-size: small;
+        font-size: 1.2rem;
     }
+}
+
+.input-item {
+    background: transparent;
+    border: none;
+    color: var(--text-color); /* Segue o Dark Mode */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    width: 80%;               
+    outline: none;
+    font-size: 1.6rem; 
+    font-weight: 500;
+    /* Ajustes de quebra de linha */
+    width: 90%;          
+    resize: none;        /* Tira aquele triângulo de puxar o tamanho */
+    overflow: hidden;    
+    display: inline-block;
+    vertical-align: top;
+    outline: none;
+    line-height: 1.4;              
+}
+.input-item::placeholder {
+    color: var(--text-color);
+    opacity: 0.4;            
+    font-style: italic;
+}
+
+.item-personalizavel {
+    margin-bottom: 15px;
+    padding: 0 10px; 
+    justify-content: start;
+}
+
+.input-nome {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-color);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 2.5rem;       
+    font-weight: bold;
+    width: 100%;          
+    text-align: center;    
+}
+
+.input-ocupacao {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-color);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.6rem;
+    opacity:0.8;
+    width: 100%; 
+    text-align: center;
+    font-weight: bold;
+}
+
+
+.input-nome::placeholder {
+    color: var(--text-color);
+    opacity: 0.3;
+    font-weight: 300;
+}
+
+.input-diainicial{
+    color: var(--text-color);
+    background: transparent;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border: none;
+    opacity: 0.7;
+    outline: none;
+
 }
