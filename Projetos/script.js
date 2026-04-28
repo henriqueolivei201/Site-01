@@ -70,3 +70,36 @@ camposEditaveis.forEach((campo, index) => {
         }
     });
 });
+
+// Aguarda o usuário escolher um arquivo
+const inputFoto = document.getElementById('input-foto');
+
+if (inputFoto) { // Só roda se encontrar o botão de input
+    inputFoto.addEventListener('change', function() {
+        const arquivo = this.files[0];
+        const imgPerfil = document.getElementById('foto-perfil'); 
+
+        if (arquivo && imgPerfil) {
+            const leitor = new FileReader();
+
+            leitor.onload = function(e) {
+                const resultadoImagem = e.target.result;
+                
+                imgPerfil.src = resultadoImagem;
+                localStorage.setItem('foto-usuario', resultadoImagem);
+            };
+
+            leitor.readAsDataURL(arquivo);
+        }
+    });
+}
+
+// Carrega a foto ao abrir a página
+window.addEventListener('load', () => {
+    const imgPerfil = document.getElementById('foto-perfil');
+    const fotoSalva = localStorage.getItem('foto-usuario');
+    
+    if (imgPerfil && fotoSalva) {
+        imgPerfil.src = fotoSalva;
+    }
+});

@@ -13,7 +13,11 @@
         <div class="perf">
             <div class="topo-site">
                 <h1>Nome: <input type="text" class="input-nome" placeholder="*Nome do Candidato"></h1>
-                <img src="./eu.png.jpg" alt="">
+                <div class="foto-container">
+                    <img id="foto-perfil" src="eu.png.jpg" alt="">
+                    <label for="input-foto" class="btn-foto"> Trocar Foto </label>
+                    <input type="file" id="input-foto" accept="image/*">
+                </div>
                 <h2>Ocupação: <input type="text" class="input-ocupacao" placeholder="Ex: Desenvolvedor Iniciante"></h2>
                 <h2> Início no dia: <input type="text" class="input-diainicial" placeholder="00/00/0000"> </h2>
             </div>
@@ -53,10 +57,9 @@
         </div>  
 </div>
 
-
+<script src="script.js"></script>
 </body>
 
-<script src="script.js"></script>
 
 </html>
 

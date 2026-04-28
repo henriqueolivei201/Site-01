@@ -20,12 +20,40 @@ body{
     --card-bg: #2d2d2d;
     --accent-color: #74b9ff;
 }
-
-    img{
-        height: 200px;
-        width: 200px; ;
-        border-radius: 40px;
+    #input-foto{
+        display: none;  /* Serve para tirar o botão de arquivo padrão*/
     }
+    .foto-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    #foto-perfil{
+
+    /* 1. Define um tamanho fixo */
+    width: 150px;
+    height: 150px;
+
+    /* 2. Faz a foto preencher o espaço sem achatar */
+    object-fit: cover;
+
+    /* 3. Garante que a foto foque no centro */
+    object-position: center;
+
+    border-radius: 30%;
+    border: 3px solid #3498db;
+}
+    .btn-foto{
+        background-color: #3498db;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-family: sans-serif;
+        font-weight: bold;
+    }
+
     .inf{
         display: flex;
         flex-direction: column;
@@ -160,5 +188,4 @@ body{
     border: none;
     opacity: 0.7;
     outline: none;
-
 }
